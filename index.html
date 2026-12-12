@@ -82,7 +82,10 @@
   .botao .texto { flex: 1; text-align: left; display: flex; flex-direction: column; gap: 0.1rem; }
   .botao small { font-size: 0.8rem; font-weight: 400; color: var(--creme-suave); }
   .botao .seta { width: 1rem; height: 1rem; opacity: 0.7; }
-  .botao:hover { background: var(--vinho); border-color: transparent; }
+  nav .botao { background: var(--rosa); color: var(--vinho-fundo); border-color: transparent; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+  nav .botao small { color: rgba(43, 10, 18, 0.72); }
+  nav .botao .seta { opacity: 0.85; }
+  nav .botao:hover { background: #F9CCD9; }
   .botao-principal { background: var(--creme); color: var(--vinho-fundo); border-color: transparent; justify-content: center; }
   .botao-principal .texto { flex: none; }
   .botao-principal:hover { background: #FFF6EC; }
@@ -122,11 +125,11 @@
 
   <nav aria-label="Links">
     <a class="botao" href="https://wa.me/5519993771932?text=Oi%2C%20Adriely%21%20Quero%20saber%20mais%20sobre%20a%20Consultoria." target="_blank" rel="noopener">
-      <span class="texto">Consultoria<small>para quem quer criar o próprio conteúdo</small></span>
+      <span class="texto">Consultoria<small>para quem quer aprender a criar conteúdo</small></span>
       <svg class="seta" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
     <a class="botao" href="https://wa.me/5519993771932?text=Oi%2C%20Adriely%21%20Quero%20saber%20mais%20sobre%20a%20Gest%C3%A3o%20de%20comunica%C3%A7%C3%A3o." target="_blank" rel="noopener">
-      <span class="texto">Gestão de comunicação<small>para quem precisa delegar</small></span>
+      <span class="texto">Gestão de comunicação<small>para quem precisa delegar a criação</small></span>
       <svg class="seta" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
     <a class="botao" href="/portfolio/">
