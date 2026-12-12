@@ -88,6 +88,16 @@
   .botao-principal:hover { background: #FFF6EC; }
   .botao:active { transform: scale(0.98); }
   .botao:focus-visible, .logo:focus-visible, footer a:focus-visible { outline: 2px solid var(--creme); outline-offset: 4px; }
+  .icones { display: flex; gap: 0.9rem; margin-top: 1.75rem; }
+  .icone {
+    display: flex; align-items: center; justify-content: center;
+    width: 2.75rem; height: 2.75rem; border-radius: 50%;
+    border: 1px solid var(--linha); color: var(--creme);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+  .icone svg { width: 1.15rem; height: 1.15rem; }
+  .icone:hover { background: var(--vinho); border-color: transparent; }
+  .icone:focus-visible { outline: 2px solid var(--creme); outline-offset: 4px; }
   footer {
     margin-top: auto;
     padding-top: 3rem;
@@ -111,10 +121,6 @@
 
 
   <nav aria-label="Links">
-    <a class="botao botao-principal" href="https://wa.me/5519993771932?text=Oi%2C%20Adriely%21%20Vim%20pelo%20Instagram%20da%20Vidotti%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
-      <span class="texto">WhatsApp</span>
-    </a>
     <a class="botao" href="https://wa.me/5519993771932?text=Oi%2C%20Adriely%21%20Quero%20saber%20mais%20sobre%20a%20Consultoria." target="_blank" rel="noopener">
       <span class="texto">Consultoria<small>para quem quer criar o próprio conteúdo</small></span>
       <svg class="seta" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -127,11 +133,12 @@
       <span class="texto">Portfólio</span>
       <svg class="seta" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
-    <a class="botao" href="mailto:oi@vidottistudio.com.br?subject=Quero%20conversar%20com%20a%20Vidotti">
-      <span class="texto">E-mail</span>
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
-    </a>
   </nav>
+
+  <div class="icones">
+    <a class="icone" href="https://wa.me/5519993771932?text=Oi%2C%20Adriely%21%20Vim%20pelo%20Instagram%20da%20Vidotti%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
+    <a class="icone" href="mailto:oi@vidottistudio.com.br?subject=Quero%20conversar%20com%20a%20Vidotti" aria-label="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></a>
+  </div>
 
   <footer>
     <svg viewBox="24 10 72 88" aria-hidden="true"><polygon fill="currentColor" points="60,12 62.7,55.5 74.1,47.9 66.5,59.3 94,62 66.5,64.7 74.1,76.1 62.7,68.5 60,96 57.3,68.5 45.9,76.1 53.5,64.7 26,62 53.5,59.3 45.9,47.9 57.3,55.5"/></svg>
